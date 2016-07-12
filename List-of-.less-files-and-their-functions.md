@@ -1,3 +1,3 @@
 ## List of `.less` files
 
-`_country-mixin.less` contains definition ALL the overriding of colors for the different country sites should be defined there
+* `_country-mixin.less` contains definition of **ALL** the overriding of colors for the different country sites
